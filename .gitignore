@@ -1,0 +1,52 @@
+# PowerShell Module - .gitignore
+
+# Build artifacts
+bin/
+obj/
+publish/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+
+# PowerShell Gallery package
+*.nupkg
+
+# IDE and Editor files
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and reports
+*.log
+*-report-*.csv
+workload-*.csv
+*-audit-*.csv
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# User-specific configurations
+appsettings.local.json
+secrets.json
+
+# Module cache
+*.psm1.cache
+
+# Pester test cache
+Pester*.xml
+
+# Output folders
+output/
+dist/
